@@ -1,70 +1,18 @@
-# hello-adi.xyz
+<h1 align="center">Hello 👋, I'm Aditya</h1>
 
-Personal site for [Aditya](https://hello-adi.xyz) — Space Jam / GeoCities vibes, projects, and digital nostalgia.
+- 💬 Ask me about **the latest project I have in mind**
 
-Static HTML/CSS/JS on GitHub Pages. No build step.
+- 📫 How to reach me **aditya.net09@gmail.com**
 
-## Local preview
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+</p>
 
-Use a small static server so `data/projects.json` can load (browsers block `fetch` on `file://`):
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
 
-```bash
-cd hello-adi-main
-python3 -m http.server 8080
-```
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hello-adi&show_icons=true&locale=en&layout=compact" alt="hello-adi" /></p>
 
-Open http://localhost:8080
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=hello-adi&show_icons=true&theme=synthwave&locale=en" alt="hello-adi" /></p>
 
-## How to add a project
-
-1. Add an image under `images/` (or reuse an existing GIF).
-2. Append an object to `data/projects.json`:
-
-```json
-{
-  "id": "my-new-thing",
-  "title": "My New Thing",
-  "blurb": "One or two sentences.",
-  "image": "images/your-image.gif",
-  "imageAlt": "Short description of the image",
-  "tags": ["fun", "app"],
-  "status": "wip",
-  "links": [
-    { "label": "GitHub", "url": "https://github.com/hello-adi/…" }
-  ]
-}
-```
-
-**Tags** used by filters: `fun`, `extension`, `app`, `data`, `design`, `cli`, `web`  
-**Status:** `live` | `wip` | `prototype`
-
-3. Deploy (push to the Pages branch). No other files required.
-
-## Structure
-
-```
-css/          shared tokens, page styles, slim Win95 chrome
-js/           audio, hero easter egg, projects renderer
-data/         projects.json
-images/       GIFs & art
-files/        resume, audio
-projects/     self-contained project sites (e.g. BR2049)
-```
-
-## Pages
-
-| Page | Path |
-|------|------|
-| Home (orbit) | `index.html` |
-| Projects | `projects.html` |
-| About | `about.html` |
-| Why / Someday | `someday.html` |
-| Site map | `sitemap.html` |
-| Ideas | `ideas.html` |
-| Random (DVD) | `random.html` |
-
-## Contact
-
-- Email: aditya.net09@gmail.com
-- GitHub: [hello-adi](https://github.com/hello-adi)
-- LinkedIn: [aditya-l](https://www.linkedin.com/in/aditya-l/)
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=hello-adi&" alt="hello-adi" /></p>
