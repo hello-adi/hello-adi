@@ -2,104 +2,158 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Design Blog</title>
-    <link href="someday.css" rel="stylesheet" type="text/css" media="screen" />
-    <link rel="stylesheet" type="text/css" href="aesthetic.css" />
-    <link rel="icon" type="image/x-icon" href="/images/cursor/sun.ico" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Why this site looks like the old web — inspirations and Someday by The Strokes."
+    />
+    <title>Why? — hello-adi</title>
+    <link rel="icon" type="image/x-icon" href="images/cursor/sun.ico" />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/win95.css" />
+    <link rel="stylesheet" href="css/someday.css" />
   </head>
   <body>
-    <div class="header">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <a class="home-control" href="index.html">
+      <img src="images/back2.gif" alt="" width="36" height="36" />
+      <span>Home</span>
+    </a>
+
+    <div class="header" aria-hidden="true">
       <div class="left-box">
         <img
           src="images/dancing-man.gif"
-          alt="dancing man gif"
+          alt=""
           class="dance-gif"
+          width="80"
+          height="70"
         />
       </div>
       <div class="right-box">
-        <img src="images/passion.gif" alt="graphic design is my passion" />
+        <img
+          src="images/passion.gif"
+          alt=""
+          width="320"
+          height="80"
+        />
       </div>
     </div>
-    <div class="container">
+
+    <main id="main" class="container">
       <h1>Why?</h1>
       <p>
-        "In an age where we interact primarily with branded and marketed web
+        “In an age where we interact primarily with branded and marketed web
         content,
-        <a href="https://www.cameronsworld.net/" target="_blank"
-          >Cameron’s World</a
+        <a
+          href="https://www.cameronsworld.net/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Cameron’s World<span class="sr-only"> (opens in new tab)</span></a
         >
         is a tribute to the lost days of unrefined self-expression on the
         Internet. This project recalls the visual aesthetics from an era when it
-        was expected that personal spaces would always be under construction."
+        was expected that personal spaces would always be under construction.”
         When building my personal website, it seemed fair to include the song
-        that evoked the memory of a lost time. Performed by The Strokes, Someday
-        is a song about feeling nostalgic for a time. I like the music video
-        where a group of friends are sitting together and enjoying each other's
-        company. So, as you explore the website, allow yourself to be seranaded
-        by the song that inspired it all.
+        that evoked the memory of a lost time. Performed by The Strokes,
+        <em>Someday</em> is a song about feeling nostalgic for a time. I like
+        the music video where a group of friends are sitting together and
+        enjoying each other’s company. So, as you explore the website, allow
+        yourself to be serenaded by the song that inspired it all.
       </p>
-      <div class="aesthetic-windows-95-modal">
-        <!-- Title Bar -->
-        <div class="aesthetic-windows-95-modal-title-bar">
-          <div class="aesthetic-windows-95-modal-title-bar-text">
-            Someday - The Strokes
-          </div>
 
-          <div class="aesthetic-windows-95-modal-title-bar-controls">
-            <div class="aesthetic-windows-95-button-title-bar">
-              <button>X</button>
+      <div class="video-wrap">
+        <div class="aesthetic-windows-95-modal">
+          <div class="aesthetic-windows-95-modal-title-bar">
+            <div class="aesthetic-windows-95-modal-title-bar-text">
+              Someday - The Strokes
+            </div>
+            <div class="aesthetic-windows-95-modal-title-bar-controls">
+              <div class="aesthetic-windows-95-button-title-bar">
+                <button type="button" aria-hidden="true" tabindex="-1">X</button>
+              </div>
+            </div>
+          </div>
+          <div class="aesthetic-effect-crt">
+            <div class="embed-responsive">
+              <iframe
+                src="https://player.vimeo.com/video/19364304?h=11fd4e7c4a"
+                title="The Strokes — Someday music video on Vimeo"
+                allow="fullscreen; picture-in-picture"
+                allowfullscreen
+                loading="lazy"
+              ></iframe>
             </div>
           </div>
         </div>
-        <div class="aesthetic-effect-crt">
-          <iframe
-            src="https://player.vimeo.com/video/19364304?h=11fd4e7c4a"
-            width="640"
-            height="480"
-            frameborder="0"
-            allow="autoplay; fullscreen; picture-in-picture"
-            allowfullscreen
-          ></iframe>
-        </div>
-        <img src="images/ne" alt="" />
       </div>
 
       <p>
         This website is an amalgamation of graphics and styles from classic
         websites. The
-        <a href="https://www.spacejam.com/1996/jam.html" target="_blank"
-          >Space Jam</a
+        <a
+          href="https://www.spacejam.com/1996/jam.html"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Space Jam<span class="sr-only"> (opens in new tab)</span></a
         >
         website is a piece of digital history and served as the primary
         inspiration. Another inspiration was the
-        <a href="https://yesterweb.org/no-to-web3/" target="_blank"
-          >Yesterweb,</a
-        >
-        for it's nice and clean delivery of information. I also got many cool
+        <a
+          href="https://yesterweb.org/no-to-web3/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Yesterweb<span class="sr-only"> (opens in new tab)</span></a
+        >, for its nice and clean delivery of information. I also got many cool
         stamps, backgrounds, and design inspiration from
-        <a href="https://lu.tiny-universes.net/index2.html">Lulu's website.</a>
-        Such a cool and creative place.
-        <a href="https://solaria.neocities.org/">Solaria's Webspace</a> was
-        instrumental for CSS tips, design inspiration and cool assets. Finally,
-        this would not have been possible without the help of
-        <a href="https://gifcities.org/" target="_blank">GifCities</a> a search
-        engine for GeoCities animated GIFs.
+        <a
+          href="https://lu.tiny-universes.net/index2.html"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Lulu’s website<span class="sr-only"> (opens in new tab)</span></a
+        >. Such a cool and creative place.
+        <a
+          href="https://solaria.neocities.org/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Solaria’s Webspace<span class="sr-only"> (opens in new tab)</span></a
+        >
+        was instrumental for CSS tips, design inspiration and cool assets.
+        Finally, this would not have been possible without the help of
+        <a
+          href="https://gifcities.org/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >GifCities<span class="sr-only"> (opens in new tab)</span></a
+        >
+        — a search engine for GeoCities animated GIFs.
       </p>
-    </div>
-    <!-- Footer Section -->
+    </main>
+
     <footer>
-      <br />
       <small
         >Made with ❤️ by adi
-        <a href="https://www.youtube.com/watch?v=0C58ttB2-Qg" target="_blank"
-          >(with a little help from the internet)</a
+        <a
+          href="https://www.youtube.com/watch?v=0C58ttB2-Qg"
+          target="_blank"
+          rel="noopener noreferrer"
+          >(with a little help from the internet)<span class="sr-only">
+            (opens in new tab)</span
+          ></a
         ></small
       >
-      <div class="button-footer">
-        <img src="images/wwwbutton.gif" alt="www button" />
-        <img src="images/pik.gif" alt="pikachu gif" />
-        <img src="images/b-AllWeHaveIsEachOther.png" alt="friendship button" />
+      <div class="button-footer" aria-hidden="true">
+        <img src="images/wwwbutton.gif" alt="" width="88" height="31" />
+        <img src="images/pik.gif" alt="" width="88" height="31" />
+        <img
+          src="images/b-AllWeHaveIsEachOther.png"
+          alt=""
+          width="88"
+          height="31"
+        />
       </div>
     </footer>
   </body>

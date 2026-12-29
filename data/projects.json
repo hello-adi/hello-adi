@@ -1,0 +1,122 @@
+[
+  {
+    "id": "lmp",
+    "title": "LMP - Language Media Player",
+    "blurb": "Simple media player supporting dual language subtitles. Useful for learning a new language.",
+    "image": "images/code.gif",
+    "imageAlt": "Placeholder for LMP project",
+    "tags": ["app", "fun"],
+    "status": "wip",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/hello-adi/lmp"
+      }
+    ]
+  },
+  {
+    "id": "hris-canson",
+    "title": "Hris Canson",
+    "blurb": "A browser extension that gently nudges you to reconsider a purchase. So, take a seat and rethink your choices.",
+    "image": "images/Hris Canson.png",
+    "imageAlt": "Hris Canson extension artwork",
+    "tags": ["extension"],
+    "status": "live",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/hello-adi/hris-canson"
+      }
+    ]
+  },
+  {
+    "id": "f1-data-visualizer",
+    "title": "F1 Data Visualizer",
+    "blurb": "Data science project for Formula 1 data exploration and visualization.",
+    "image": "images/speed.gif",
+    "imageAlt": "Placeholder speed GIF for F1 data visualizer",
+    "tags": ["data", "web"],
+    "status": "wip",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/hello-adi/f1-data-visualizer"
+      }
+    ]
+  },
+  {
+    "id": "nba-salary-vis",
+    "title": "NBA Salary Visualizer 26-27",
+    "blurb": "Simple dashboard to visualize current NBA salaries. Built with React + Vite/Python + SQL",
+    "image": "images/wemby.gif",
+    "imageAlt": "Wemby GIF for NBA Salary viz",
+    "tags": ["data"],
+    "status": "live",
+    "links": [
+      {
+        "label": "Link",
+        "url": "https://nba-salary.netlify.app/"
+      }
+    ]
+  },
+  {
+    "id": "on-sale",
+    "title": "On Sale",
+    "blurb": "Thought about this project when i was doing some reading, there is always something on sale, I guess",
+    "image": "images/briefcase.gif",
+    "imageAlt": "Placeholder for On Sale project",
+    "tags": ["app", "fun"],
+    "status": "wip",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/hello-adi/on-sale"
+      }
+    ]
+  },
+  {
+    "id": "wardrobe",
+    "title": "Wardrobe",
+    "blurb": "A clothing website for tracking what i actually wear.",
+    "image": "images/computer1.gif",
+    "imageAlt": "Placeholder for Wardrobe app",
+    "tags": ["app", "fun"],
+    "status": "wip",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/hello-adi/wardrobe"
+      }
+    ]
+  },
+  {
+    "id": "pennywise",
+    "title": "Pennywise",
+    "blurb": "A simple and convinent money-management app to keep tabs on spending and savings.",
+    "image": "images/myresume.gif",
+    "imageAlt": "Placeholder for Pennywise money manager",
+    "tags": ["app", "fun"],
+    "status": "wip",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/hello-adi/pennywise"
+      }
+    ]
+  },
+  {
+    "id": "anarchy-chess",
+    "title": "Anarchy Chess",
+    "blurb": "Details coming soon.",
+    "image": "images/clipart_games_010.gif",
+    "imageAlt": "Placeholder for Anarchy Chess",
+    "tags": ["fun", "app", "web"],
+    "status": "wip",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/hello-adi/anarchy-chess"
+      }
+    ]
+  }
+]

@@ -2,116 +2,207 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link href="sitemap.css" rel="stylesheet" type="text/css" media="screen" />
-    <title>The Sitemap</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="description" content="Site map for hello-adi.xyz" />
+    <title>Site Map — hello-adi</title>
+    <link rel="icon" type="image/x-icon" href="images/cursor/visitor.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/sitemap.css" />
   </head>
   <body>
-    <img class="site-map-logo" src="images/b-sitemap.gif" alt="Sitemap logo" />
-    <div class="container">
-      <div class="projects info">
-        <div class="projects-icon icon">
-          <img src="images/projects..gif" alt="" />
-        </div>
-        <div class="projects-content info-child">
-          <p>
-            Projects is the main repository for information about my favourite
-            projects. Here you can find the description, motivation, and links
-            for each project.
-          </p>
-        </div>
-      </div>
-      <div class="about-me info">
-        <div class="about-me-icon icon">
-          <img src="images/aboutme1.gif" alt="" />
-        </div>
-        <div class="about-me-content info-child">
-          <p>A little info about me, my interests and what I am up to.</p>
-        </div>
-      </div>
-      <div class="linkedin info">
-        <div class="linkedin-icon icon">
-          <img
-            src="images/workstation_office_chair_spinning_md_clr.gif"
-            alt="Spinning Chair/Linkedin icon"
-          />
-        </div>
-        <div class="linkedin-content info-child">
-          <p>
-            Redirects to my LinkedIn. Has information about my professional
-            work.
-          </p>
-        </div>
-      </div>
-      <div class="github info">
-        <div class="github-icon icon"><img src="images/a_pc.gif" alt="" /></div>
-        <div class="github-content info-child">
-          <p>
-            Like the LinkedIn icon, this redirects to the GitHub page. Here you
-            can view the tech behind each project.
-          </p>
-        </div>
-      </div>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <a class="home-control" href="index.html">
+      <img src="images/back2.gif" alt="" width="36" height="36" />
+      <span>Home</span>
+    </a>
 
-      <div class="resume info">
-        <div class="resume-icon icon">
-          <img src="images/myresume.gif" alt="" />
-        </div>
-        <div class="resume info-child">
-          <p>Grab a copy of my resume for your reference.</p>
-        </div>
-      </div>
+    <img
+      class="site-map-logo"
+      src="images/b-sitemap.gif"
+      alt=""
+      width="200"
+      height="80"
+      decoding="async"
+    />
 
-      <div class="ideas info">
-        <div class="ideas-icon icon">
-          <img src="images/idea.gif" alt="Idea image" />
+    <main id="main">
+      <h1 class="sr-only">Site map</h1>
+      <div class="container">
+        <div class="info">
+          <a class="info-link" href="projects.html">
+            <div class="icon">
+              <img src="images/projects..gif" alt="" width="80" height="80" />
+            </div>
+            <div class="info-child">
+              <span class="label">Projects</span>
+              <p>
+                Selected projects, hopefully the list keeps growing.
+              </p>
+            </div>
+          </a>
         </div>
-        <div class="ideas-content info-child"><p>Work in Progress</p></div>
-      </div>
-      <div class="game info">
-        <div class="game-icon icon">
-          <img src="images/football1.gif" alt="Football image" />
-        </div>
-        <div class="game-content info-child">
-          <p>
-            Games to keep you engaged if you get bored while browsing the
-            website.
-          </p>
-        </div>
-      </div>
-      <div class="random info">
-        <div class="random-icon icon">
-          <img src="images/EXRANDOM.gif" alt="Random Image" />
-        </div>
-        <div class="random-content info-child">
-          <p>Random fun webpage that I update occasionally.</p>
-        </div>
-      </div>
 
-      <div class="email info">
-        <div class="email-icon icon">
-          <img src="images/Eatmail.gif" alt="mail icon" />
+        <div class="info">
+          <a class="info-link" href="about.html">
+            <div class="icon">
+              <img src="images/aboutme1.gif" alt="" width="80" height="80" />
+            </div>
+            <div class="info-child">
+              <span class="label">About</span>
+              <p>little information about moi.</p>
+            </div>
+          </a>
         </div>
-        <div class="email-content info-child"><p>Drop me an email!</p></div>
-      </div>
 
-      <div class="site-map info">
-        <div class="site-map-icon icon">
-          <img src="images/p-sitemap.gif" alt="sitemap logo" />
+        <div class="info">
+          <a
+            class="info-link"
+            href="https://www.linkedin.com/in/aditya-l/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="icon">
+              <img
+                src="images/workstation_office_chair_spinning_md_clr.gif"
+                alt=""
+                width="80"
+                height="80"
+              />
+            </div>
+            <div class="info-child">
+              <span class="label">LinkedIn</span>
+              <p>
+                Professional profile.
+                <span class="sr-only">Opens in a new tab.</span>
+              </p>
+            </div>
+          </a>
         </div>
-        <div class="site-map-content info-child"><p>Here you are.</p></div>
-      </div>
 
-      <div class="why info">
-        <div class="why-icon icon"><img src="images/why.gif" alt="" /></div>
-        <div class="why-content info-child">
-          <p>
-            Go behind the scenes of the website. See why it looks the way it
-            looks (for better or worse) Also has the sources I looked at for
-            inspiration.
-          </p>
+        <div class="info">
+          <a
+            class="info-link"
+            href="https://www.github.com/hello-adi/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="icon">
+              <img src="images/a_pc.gif" alt="" width="80" height="80" />
+            </div>
+            <div class="info-child">
+              <span class="label">GitHub</span>
+              <p>
+                Code, repos and demos behind the projects.
+                <span class="sr-only">Opens in a new tab.</span>
+              </p>
+            </div>
+          </a>
+        </div>
+
+        <div class="info">
+          <a
+            class="info-link"
+            href="files/Aditya_L_Resume_data.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="icon">
+              <img src="images/myresume.gif" alt="" width="80" height="80" />
+            </div>
+            <div class="info-child">
+              <span class="label">Resume</span>
+              <p>
+                Grab a PDF copy of my resume.
+                <span class="sr-only">Opens in a new tab.</span>
+              </p>
+            </div>
+          </a>
+        </div>
+
+        <div class="info">
+          <a class="info-link" href="ideas.html">
+            <div class="icon">
+              <img src="images/idea.gif" alt="" width="80" height="80" />
+            </div>
+            <div class="info-child">
+              <span class="label">Ideas</span>
+              <p>Idea board under construction.</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="info">
+          <a class="info-link" href="ideas.html" title="Games coming soon">
+            <div class="icon">
+              <img src="images/football1.gif" alt="" width="80" height="80" />
+            </div>
+            <div class="info-child">
+              <span class="label">Games</span>
+              <p>Simple games to keep you engaged. it's coming soon.</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="info">
+          <a class="info-link" href="random.html">
+            <div class="icon">
+              <img src="images/EXRANDOM.gif" alt="" width="80" height="80" />
+            </div>
+            <div class="info-child">
+              <span class="label">Random</span>
+              <p>Random fun page updated occasionally.</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="info">
+          <a class="info-link" href="mailto:aditya.net09@gmail.com">
+            <div class="icon">
+              <img src="images/Eatmail.gif" alt="" width="80" height="80" />
+            </div>
+            <div class="info-child">
+              <span class="label">Email</span>
+              <p>Drop me an email!</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="info">
+          <a class="info-link" href="sitemap.html" aria-current="page">
+            <div class="icon">
+              <img src="images/p-sitemap.gif" alt="" width="80" height="80" />
+            </div>
+            <div class="info-child">
+              <span class="label">Site Map</span>
+              <p>Here you are.</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="info">
+          <a class="info-link" href="someday.html">
+            <div class="icon">
+              <img src="images/why.gif" alt="" width="80" height="80" />
+            </div>
+            <div class="info-child">
+              <span class="label">Why?</span>
+              <p>
+                Behind the scenes — why it looks this way, plus inspiration
+                sources.
+              </p>
+            </div>
+          </a>
         </div>
       </div>
-    </div>
+    </main>
   </body>
 </html>

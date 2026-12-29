@@ -1,0 +1,168 @@
+/*
+  Slim Win95 chrome — only classes used by hello-adi.xyz
+  Extracted from aesthetic.css (full library no longer shipped)
+*/
+
+/* CRT scanline overlay (someday video) */
+@keyframes flicker {
+  0% { opacity: 0.64516; }
+  5% { opacity: 0.14498; }
+  10% { opacity: 0.45859; }
+  15% { opacity: 0.96701; }
+  20% { opacity: 0.39187; }
+  25% { opacity: 0.75238; }
+  30% { opacity: 0.15513; }
+  35% { opacity: 0.09817; }
+  40% { opacity: 0.1101; }
+  45% { opacity: 0.38346; }
+  50% { opacity: 0.23513; }
+  55% { opacity: 0.51059; }
+  60% { opacity: 0.32321; }
+  65% { opacity: 0.97128; }
+  70% { opacity: 0.1675; }
+  75% { opacity: 0.95425; }
+  80% { opacity: 0.04611; }
+  85% { opacity: 0.25029; }
+  90% { opacity: 0.02162; }
+  95% { opacity: 0.04055; }
+  100% { opacity: 0.4636; }
+}
+
+.aesthetic-effect-crt {
+  display: inline-block;
+  position: relative;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #121010;
+  max-width: 100%;
+}
+
+.aesthetic-effect-crt::after {
+  content: " ";
+  display: block;
+  position: absolute;
+  inset: 0;
+  background: rgba(18, 16, 16, 0.1);
+  opacity: 0;
+  z-index: 2;
+  pointer-events: none;
+  animation: flicker 0.15s infinite;
+}
+
+.aesthetic-effect-crt::before {
+  content: " ";
+  display: block;
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%),
+    linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+  z-index: 2;
+  background-size: 100% 2px, 3px 100%;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aesthetic-effect-crt::after {
+    animation: none;
+    opacity: 0.15;
+  }
+}
+
+/* Modal shell */
+.aesthetic-windows-95-modal {
+  border: 1px solid;
+  box-shadow: 1px 1px 0 0 #000;
+  border-top: 1px solid #dfdfdf;
+  border-left: 1px solid #dfdfdf;
+  display: block;
+  background-color: #bfbfbf;
+  padding: 4px;
+  max-width: 100%;
+}
+
+.aesthetic-windows-95-modal .aesthetic-windows-95-modal-title-bar {
+  border: 1px solid;
+  box-shadow: 1px 1px 0 0 #000;
+  border-top: 1px solid #dfdfdf;
+  border-left: 1px solid #dfdfdf;
+  text-align: left;
+  background: #000084;
+  outline: 0;
+  padding: 0 4px;
+  height: 24px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.aesthetic-windows-95-modal .aesthetic-windows-95-modal-title-bar-text {
+  color: #fff;
+  font-size: 0.85rem;
+}
+
+.aesthetic-windows-95-modal .aesthetic-windows-95-modal-title-bar-controls {
+  margin-left: auto;
+}
+
+/* Buttons */
+.aesthetic-windows-95-button,
+.aesthetic-windows-95-button-title-bar {
+  border: 1px solid;
+  border-top-color: #dfdfdf;
+  border-left-color: #dfdfdf;
+  border-bottom-color: #808080;
+  border-right-color: #808080;
+  box-shadow: 1px 1px 0 0 #000;
+  color: #000;
+  background-color: #bfbfbf;
+  text-align: center;
+  width: 75px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2px;
+}
+
+.aesthetic-windows-95-button button,
+.aesthetic-windows-95-button-title-bar button {
+  background: none;
+  color: inherit;
+  border: none;
+  font: inherit;
+  cursor: pointer;
+  padding: 2px;
+  width: 100%;
+  min-height: 28px;
+}
+
+.aesthetic-windows-95-button button:focus-visible,
+.aesthetic-windows-95-button-title-bar button:focus-visible {
+  outline: 1px dashed #000;
+  outline-offset: 1px;
+}
+
+.aesthetic-windows-95-button:active,
+.aesthetic-windows-95-button-title-bar:active {
+  transform: translateY(1px);
+  box-shadow: 1px 1px #000;
+}
+
+.aesthetic-windows-95-button-title-bar {
+  width: 16px;
+  height: 16px;
+  font-size: 1rem;
+  padding: 0 2px 1px;
+  font-family: sans-serif;
+  font-weight: normal;
+}
+
+.aesthetic-windows-95-button-title-bar button {
+  padding: 1px;
+  min-height: 0;
+  line-height: 1;
+}

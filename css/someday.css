@@ -1,0 +1,155 @@
+body {
+  margin: 0;
+  min-height: 100dvh;
+  min-height: 100vh;
+  background: url("../images/lu-aliengutz5.png") repeat;
+  cursor: url("../images/cursor/Music Disk.ico"), auto;
+  font-family: "Courier New", Courier, monospace;
+  padding-bottom: calc(1rem + var(--safe-bottom));
+}
+
+.header {
+  display: flex;
+  border-bottom: 3mm ridge ghostwhite;
+  min-height: 100px;
+  height: auto;
+  max-height: 120px;
+}
+
+.dance-gif {
+  max-height: 100px;
+  width: auto;
+  display: block;
+}
+
+.left-box {
+  background-color: transparent;
+  flex: 0 0 auto;
+  max-width: 15%;
+  min-width: 64px;
+  border-right: 3mm ridge ghostwhite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.25rem;
+}
+
+.right-box {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.25rem;
+  min-width: 0;
+}
+
+.right-box img {
+  max-height: 90px;
+  width: auto;
+  object-fit: contain;
+}
+
+.container {
+  margin: 1.5rem auto;
+  max-width: 650px;
+  width: calc(100% - 1.5rem);
+  line-height: 1.8;
+  font-size: clamp(1rem, 2.5vw, 1.125rem);
+  color: #000;
+  padding: clamp(0.75rem, 3vw, 1.25rem) clamp(1rem, 4vw, 2.5rem);
+  background-color: bisque;
+  opacity: 0.95;
+}
+
+.container h1 {
+  text-align: center;
+  line-height: 1.2;
+  margin-top: 0;
+}
+
+.container a {
+  color: #0033aa;
+  text-underline-offset: 2px;
+}
+
+.container a:hover {
+  color: #000;
+}
+
+/* Fluid video embed */
+.video-wrap {
+  margin: 1rem 0;
+  max-width: 100%;
+}
+
+.video-wrap .aesthetic-windows-95-modal {
+  max-width: 100%;
+}
+
+.embed-responsive {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  aspect-ratio: 4 / 3;
+  background: #000;
+}
+
+.embed-responsive iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  max-width: none;
+}
+
+.aesthetic-effect-crt {
+  display: block;
+  width: 100%;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 2rem;
+  opacity: 0.95;
+  padding: 0 1rem calc(1rem + var(--safe-bottom));
+}
+
+footer small {
+  color: #000;
+  background-color: antiquewhite;
+  padding: 0.6rem 0.75rem;
+  margin-bottom: 0.75rem;
+  text-align: center;
+  max-width: 36rem;
+}
+
+footer small a {
+  color: #0033aa;
+}
+
+.button-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.button-footer img {
+  max-height: 48px;
+  width: auto;
+}
+
+@media (max-width: 480px) {
+  .header {
+    max-height: none;
+  }
+
+  .left-box {
+    max-width: 22%;
+  }
+}

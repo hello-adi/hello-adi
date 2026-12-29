@@ -2,68 +2,119 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link href="projects.css" rel="stylesheet" type="text/css" media="screen" />
-    <title>My Projects</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Aditya’s projects"
+    />
+    <title>Projects — hello-adi</title>
+    <link rel="icon" type="image/x-icon" href="images/cursor/sun.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bungee&family=Jost:ital,wght@0,500;1,500&family=Zilla+Slab:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/projects.css" />
   </head>
   <body>
-    <div class="container">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <a class="home-control" href="index.html">
+      <img src="images/back2.gif" alt="" width="36" height="36" />
+      <span>Home</span>
+    </a>
+
+    <main id="main" class="projects-shell">
       <h1>Favourite Projects</h1>
-      <div class="projects-grid">
-        <div class="project-card">
-          <img src="images/sao.jpg" alt="Ferris Bueller SAO" />
-          <h2>Social Art Online</h2>
-          <p>
-            A web app utilizing the National Gallery of Art database to act as a
-            platform for users to comment and share their thoughts on art
-            pieces. An attempt to bring the traditional art gallery experience
-            at home. You know, enjoying art socially in an online setting.
-            <a
-              href="https://github.com/hello-adi/socialartonline"
-              target="_blank"
-              >Check it out</a
-            >
-          </p>
-        </div>
-        <div class="project-card">
-          <img src="images/Hris Canson.png" alt="Hris Canson" />
-          <h2>Hris Canson</h2>
-          <p>
-            A web extension to help you curb your spending by gently nudging you
-            to reconsider a purchase.
-          </p>
-        </div>
-        <div class="project-card">
-          <img src="images/baseline.png" alt="Baseline" />
-          <h2>Baseline</h2>
-          <p>
-            A prototype/landing page for a dating app set in the Blade Runner
-            2049 universe. For my interaction design class.
-            <a href="projects/br2049/index.html">Check it out!</a>
-          </p>
-        </div>
-        <div class="project-card">
-          <img src="images/C&H.png" alt="Calvin and Hobbes" />
-          <h2>Calvin and Hobbes</h2>
-          <p>
-            A quick and simple CLI tool for downloading C&H comic strips.
-            <a href="https://github.com/hello-adi/calvinandhobbes"
-              >Check out v1</a
-            >
-            . A version 2 is on the way to make it part of a daily newsletter.
-          </p>
-        </div>
-        <!-- <div class="project-card">
-          <img src="project5.jpg" alt="Project 5" />
-          <h2>Project 5</h2>
-          <p>Description of Project 5.</p>
-        </div>
-        <div class="project-card">
-          <img src="project6.jpg" alt="Project 6" />
-          <h2>Project 6</h2>
-          <p>Description of Project 6.</p>
-        </div> -->
+      <p class="projects-intro">
+        Pick a stamp to read more and check the project out.
+      </p>
+
+      <p class="filter-label" id="filter-label">Filter</p>
+      <div
+        id="project-filters"
+        class="project-filters"
+        role="toolbar"
+        aria-labelledby="filter-label"
+      ></div>
+      <p id="projects-status" class="projects-status" aria-live="polite"></p>
+
+      <div id="projects-grid" class="projects-grid"></div>
+
+      <div id="projects-noscript" class="noscript-fallback">
+        <noscript>
+          <h2>Projects (JavaScript off)</h2>
+          <article>
+            <h3>LMP</h3>
+            <p>
+              Details coming soon.
+              <a href="https://github.com/hello-adi/lmp" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
+          </article>
+          <article>
+            <h3>Hris Canson</h3>
+            <p>
+              Browser extension that nudges you to reconsider purchases.
+              <a href="https://github.com/hello-adi/hris-canson" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
+          </article>
+          <article>
+            <h3>F1 Data Visualizer</h3>
+            <p>
+              Formula 1 data exploration and visualization.
+              <a href="https://github.com/hello-adi/f1-data-visualizer" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
+          </article>
+          <article>
+            <h3>Data Science 2</h3>
+            <p>
+              Second data science / analytics project.
+              <a href="https://github.com/hello-adi/data-science-2" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
+          </article>
+          <article>
+            <h3>On Sale</h3>
+            <p>
+              Details coming soon.
+              <a href="https://github.com/hello-adi/on-sale" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
+          </article>
+          <article>
+            <h3>Grass is Greener</h3>
+            <p>
+              Details coming soon.
+              <a href="https://github.com/hello-adi/grass-is-greener" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
+          </article>
+          <article>
+            <h3>Wardrobe</h3>
+            <p>
+              Clothing / wardrobe tracking app.
+              <a href="https://github.com/hello-adi/wardrobe" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
+          </article>
+          <article>
+            <h3>Pennywise</h3>
+            <p>
+              Money manager app.
+              <a href="https://github.com/hello-adi/pennywise" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
+          </article>
+          <article>
+            <h3>Anarchy Chess</h3>
+            <p>
+              Details coming soon.
+              <a href="https://github.com/hello-adi/anarchy-chess" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
+          </article>
+        </noscript>
       </div>
-    </div>
+    </main>
+
+    <script src="js/projects.js" defer></script>
   </body>
 </html>

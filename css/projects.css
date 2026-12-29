@@ -1,0 +1,363 @@
+body {
+  margin: 0;
+  min-height: 100dvh;
+  min-height: 100vh;
+  background: #000 url("../images/stars.gif");
+  animation: background 12s infinite linear;
+  color: var(--color-white);
+  font-family: "Zilla Slab", Georgia, "Times New Roman", serif;
+  cursor: url("../images/cursor/sun.ico"), auto;
+  padding-bottom: calc(1.5rem + var(--safe-bottom));
+}
+
+@keyframes background {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 307px 133px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body {
+    animation: none;
+  }
+}
+
+.projects-shell {
+  margin: 1rem auto 2rem;
+  max-width: 900px;
+  width: calc(100% - 1.5rem);
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  padding-bottom: clamp(2rem, 5vw, 3.5rem);
+  background-color: var(--color-bg-dark);
+  border-radius: 12px;
+  border: 1px solid #4b0082;
+  text-align: center;
+  box-shadow: 2px 0 0 mediumblue, 4px 0 0 green, 6px 0 0 darkred,
+    -2px 0 0 mediumblue, -4px 0 0 green, -6px 0 0 darkred;
+}
+
+.projects-shell h1 {
+  background-color: var(--color-red);
+  display: inline-block;
+  margin: 0 auto 1.25rem;
+  padding: 0.15rem 1.25rem;
+  font-size: clamp(1.6rem, 5vw, 2.5rem);
+  font-family: "Jost", system-ui, sans-serif;
+  font-weight: 500;
+  font-style: italic;
+  color: #fff;
+}
+
+.projects-intro {
+  font-family: "Zilla Slab", Georgia, "Times New Roman", serif;
+  color: var(--color-purple-text);
+  max-width: 36rem;
+  margin: 0 auto 1.25rem;
+  font-size: clamp(0.95rem, 2.5vw, 1.1rem);
+  line-height: 1.55;
+}
+
+.filter-label {
+  font-family: system-ui, sans-serif;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #b8a0d0;
+  margin: 0 0 0.4rem;
+}
+
+.project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  justify-content: center;
+  margin-bottom: 0.85rem;
+}
+
+.filter-chip {
+  font-family: system-ui, sans-serif;
+  font-size: 0.85rem;
+  min-height: 38px;
+  padding: 0.3rem 0.8rem;
+  border: 2px solid var(--color-green);
+  background: #12081c;
+  color: var(--color-green);
+  cursor: pointer;
+  border-radius: 999px;
+}
+
+.filter-chip[aria-pressed="true"] {
+  background: var(--color-green);
+  color: #000;
+  font-weight: 700;
+}
+
+.filter-chip:hover {
+  filter: brightness(1.12);
+}
+
+.projects-status {
+  font-family: system-ui, sans-serif;
+  font-size: 0.85rem;
+  color: #b8a0d0;
+  margin: 0 0 1rem;
+  min-height: 1.25em;
+}
+
+/* Shared meta / links */
+.status-badge {
+  font-family: system-ui, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.12rem 0.4rem;
+  border-radius: 3px;
+  background: #333;
+  color: #fff;
+}
+
+.status-live {
+  background: #1a5c2a;
+  color: #b8f5c4;
+}
+
+.status-wip {
+  background: #5c4a12;
+  color: #ffe08a;
+}
+
+.status-prototype {
+  background: #1a3a5c;
+  color: #a8d4ff;
+}
+
+.tag {
+  font-family: system-ui, sans-serif;
+  font-size: 0.65rem;
+  padding: 0.08rem 0.35rem;
+  border: 1px solid #6a4a8a;
+  color: #c9a8ef;
+  border-radius: 3px;
+}
+
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.project-blurb {
+  margin: 0;
+  font-family: "Zilla Slab", Georgia, "Times New Roman", serif;
+  font-size: clamp(0.95rem, 2.2vw, 1.08rem);
+  line-height: 1.6;
+  color: var(--color-purple-text);
+  max-width: 42rem;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.project-link {
+  font-family: system-ui, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-link);
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.project-link:hover {
+  color: #fff;
+}
+
+.project-icon {
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  display: block;
+  border: 2px solid #4b0082;
+  background: #000;
+  flex-shrink: 0;
+}
+
+.project-icon--empty {
+  width: 96px;
+  height: 96px;
+  background: #1a1520;
+  border: 2px solid #4b0082;
+}
+
+/* Stamp wall + detail */
+.stamp-wall {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: center;
+}
+
+.stamp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+
+.stamp-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.75rem 0.5rem 0.85rem;
+  background: var(--color-card);
+  border: 3px solid var(--color-green);
+  border-radius: 4px;
+  box-shadow: 3px 3px 0 #4b0082;
+  color: inherit;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  min-height: 160px;
+  width: 100%;
+  font: inherit;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.stamp-tile:hover {
+  transform: translate(-2px, -2px) rotate(-1deg);
+  box-shadow: 5px 5px 0 #4b0082;
+}
+
+.stamp-tile:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 3px;
+}
+
+.stamp-tile.is-open {
+  border-color: #c8f5c8;
+  box-shadow: 3px 3px 0 #218763;
+  transform: none;
+}
+
+.stamp-title {
+  font-family: "Bungee", system-ui, sans-serif;
+  font-size: 0.72rem;
+  line-height: 1.25;
+  color: #fff;
+  text-shadow: 0 -1px 0 darkred, -1px 1px 0 mediumblue, 1px 1px 0 green;
+  word-break: break-word;
+}
+
+.stamp-chevron {
+  font-size: 0.85rem;
+  color: var(--color-green);
+  line-height: 1;
+  transition: transform 0.15s ease;
+}
+
+.stamp-tile.is-open .stamp-chevron {
+  transform: rotate(90deg);
+}
+
+.stamp-detail {
+  width: 100%;
+}
+
+.stamp-panel {
+  width: 100%;
+  box-sizing: border-box;
+  padding: clamp(1rem, 3vw, 1.35rem) clamp(1rem, 3vw, 1.5rem);
+  text-align: left;
+  background: #12081c;
+  border: 2px ridge var(--color-green);
+  border-radius: 6px;
+  box-shadow: 3px 3px 0 #4b0082;
+}
+
+.stamp-panel[hidden] {
+  display: none;
+}
+
+.stamp-panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 0.75rem;
+  margin-bottom: 0.65rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px dashed rgba(154, 226, 154, 0.4);
+}
+
+.stamp-panel-title {
+  margin: 0;
+  font-family: "Bungee", system-ui, sans-serif;
+  font-size: clamp(1rem, 2.8vw, 1.25rem);
+  font-weight: 400;
+  color: #fff;
+  text-shadow: 0 -1px 0 darkred, -1px 1px 0 mediumblue, 1px 1px 0 green;
+  line-height: 1.3;
+}
+
+.empty-filter,
+.load-error {
+  font-family: system-ui, sans-serif;
+  color: var(--color-purple-text);
+  text-align: center;
+  padding: 1.25rem 1rem;
+  margin: 0;
+  border: 2px ridge var(--color-green);
+  background: var(--color-card);
+  border-radius: 6px;
+}
+
+.noscript-fallback {
+  margin-top: 1.5rem;
+  text-align: left;
+  font-family: "Zilla Slab", Georgia, "Times New Roman", serif;
+  color: var(--color-purple-text);
+}
+
+.noscript-fallback h2 {
+  color: #fff;
+  font-size: 1.15rem;
+  font-family: "Bungee", system-ui, sans-serif;
+  font-weight: 400;
+}
+
+.noscript-fallback article {
+  border: 1px solid var(--color-green);
+  padding: 0.85rem 1rem;
+  margin-bottom: 0;
+  border-bottom: none;
+  background: var(--color-card);
+}
+
+.noscript-fallback article:last-of-type {
+  border-bottom: 1px solid var(--color-green);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stamp-tile:hover {
+    transform: none;
+  }
+
+  .stamp-chevron {
+    transition: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .projects-shell {
+    border-radius: 12px;
+    box-shadow: 2px 0 0 mediumblue, -2px 0 0 mediumblue;
+  }
+}

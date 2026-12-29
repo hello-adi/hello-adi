@@ -2,165 +2,167 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link href="index.css" rel="stylesheet" type="text/css" media="screen" />
-
-    <link rel="stylesheet" type="text/css" href="aesthetic.css" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link
-      rel="icon"
-      type="image/x-icon"
-      href="/images/cursor/Earth (4 colors).ico"
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
     />
-    <script>
-      document.addEventListener("DOMContentLoaded", function () {
-        // 1 in 42 chance
-        var chance = Math.floor(Math.random() * 42) + 1;
-
-        // Select the dancing man image
-        var heroImage = document.getElementById("hero-image");
-
-        // usual dancing man path
-        var regularImage = "images/dancing-man.gif";
-
-        // Secret image URL
-        var secretImage = "images/secret.png";
-
-        // Set the hero image source based on the chance
-        if (chance === 1) {
-          heroImage.src = secretImage;
-        } else {
-          heroImage.src = regularImage;
-        }
-      });
-    </script>
-    <title>Welcome</title>
+    <meta
+      name="description"
+      content="Aditya's personal website."
+    />
+    <title>Welcome — hello-adi</title>
+    <link rel="icon" type="image/x-icon" href="images/cursor/Earth (4 colors).ico" />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/win95.css" />
+    <link rel="stylesheet" href="css/index.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
     <audio
       id="music_audio"
       src="files/The Strokes - Someday.mp3"
-      preload="auto"
-      volume="0"
+      preload="none"
       loop
     ></audio>
-    <!--Script tag to set volume, tried embedding external JS but doesn't work, will get back to it -->
-    <script>
-      audio = document.getElementById("music_audio");
-      audio.volume = 0.2;
-    </script>
-    <div class="content-container">
-      <!-- <img src="images/dancing-man.gif" alt="dancing-man" class="center-logo" /> -->
-      <!-- <a href="someday.html">
-        
-        <div class="blog">
-          <img src="/images/contact_me.gif" id="projects" alt="" />
-        </div>
-      </a> -->
 
-      <div class="aesthetic-windows-95-button mute">
-        <button id="music_button" onclick="music_audio.play()">🔈</button>
-      </div>
-      <div class="aesthetic-windows-95-button mute" id="pause_button_div">
-        <button id="music_button_pause" onclick="music_audio.pause()">
-          🔇
-        </button>
-      </div>
+    <div class="aesthetic-windows-95-button music-control">
+      <button
+        type="button"
+        id="music_toggle"
+        aria-pressed="false"
+        aria-label="Play background music"
+      >
+        🔈
+      </button>
     </div>
 
-    <!-- Space Jam Section -->
-    <main>
+    <main id="main">
       <header class="sr-only">
-        <h1>My Portfolio</h1>
+        <h1>Aditya’s website</h1>
         <p>
-          Welcome to aditya's website, the homepage is an ode to the classic
-          Space Jam movie.
+          Welcome to aditya’s website. The homepage is an ode to the classic
+          Space Jam site. Use the orbiting icons to navigate.
         </p>
       </header>
-      <img
-        src="images/dancing-man.gif"
-        alt="dancing-man"
-        class="center-logo"
-        id="hero-image"
-      />
-      <!-- Plant Icons -->
-      <div class="idea-box container">
-        <a href="ideas.html">
-          <img class="idea planet" src="images/idea.gif" alt="Ideas" />
-        </a>
-      </div>
-      <div class="game-box container">
-        <img class="game planet" src="images/football1.gif" alt="game" />
-      </div>
-      <div class="projects-box container">
-        <a href="projects.html">
-          <img
-            class="projects planet"
-            src="images/projects..gif"
-            alt="Projects."
-          />
-        </a>
-      </div>
-      <div class="random-box container">
-        <a href="random.html">
-          <img
-            class="random planet"
-            src="images/EXRANDOM.gif"
-            alt="Image of the month"
-          />
-        </a>
-      </div>
-      <div class="linkedin-box container">
-        <a href="https://www.linkedin.com/in/aditya-l/" target="_blank">
-          <img
-            class="linkedin planet"
-            src="images/workstation_office_chair_spinning_md_clr.gif"
-            alt="LinkedIn"
-          />
-        </a>
-      </div>
-      <div class="resume-box container">
-        <a href="files/Aditya_L_Resume_data.pdf" target="_blank">
-          <img class="resume planet" src="images/myresume.gif" alt="resume" />
-        </a>
-      </div>
-      <div class="why-box container">
-        <a href="someday.html">
-          <img class="why planet" src="images/why.gif" alt="Why?" />
-        </a>
-      </div>
-      <div class="email-box container">
-        <a href="mailto:aditya.net09@gmail.com">
-          <img class="email planet" src="images/Eatmail.gif" alt="email." />
-        </a>
-      </div>
-      <div class="about-me-box container">
-        <img
-          class="about-me planet"
-          src="images/aboutme1.gif"
-          alt="About moi"
-        />
-      </div>
 
-      <div class="github-box container">
-        <a href="https://www.github.com/hello-adi/" target="_blank">
-          <img class="github planet" src="images/a_pc.gif" alt="GitHub." />
+      <nav class="orbit-stage" aria-label="Site">
+        <img
+          src="images/dancing-man.gif"
+          alt=""
+          class="center-logo"
+          id="hero-image"
+          width="180"
+          height="158"
+          decoding="async"
+        />
+
+        <a
+          class="planet-link planet-projects"
+          href="projects.html"
+          aria-label="Projects"
+        >
+          <img src="images/projects..gif" alt="" width="80" height="80" decoding="async" />
         </a>
-      </div>
-      <div class="site-map-box container">
-        <a href="sitemap.html">
+
+        <a
+          class="planet-link planet-ideas"
+          href="ideas.html"
+          aria-label="Ideas"
+        >
+          <img src="images/idea.gif" alt="" width="80" height="80" decoding="async" />
+        </a>
+
+        <a
+          class="planet-link planet-game"
+          href="ideas.html"
+          aria-label="Games — coming soon"
+          title="Games — coming soon"
+        >
+          <img src="images/football1.gif" alt="" width="80" height="80" decoding="async" />
+        </a>
+
+        <a
+          class="planet-link planet-random"
+          href="random.html"
+          aria-label="Random fun page"
+        >
+          <img src="images/EXRANDOM.gif" alt="" width="80" height="80" decoding="async" />
+        </a>
+
+        <a
+          class="planet-link planet-linkedin"
+          href="https://www.linkedin.com/in/aditya-l/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn (opens in new tab)"
+        >
           <img
-            class="site-map planet"
-            src="images/p-sitemap.gif"
-            alt="Site Map planet."
+            src="images/workstation_office_chair_spinning_md_clr.gif"
+            alt=""
+            width="80"
+            height="80"
+            decoding="async"
           />
         </a>
-      </div>
+
+        <a
+          class="planet-link planet-resume"
+          href="https://docs.google.com/document/d/1XspXWC0_sA_yJ8Fp20qgCDuBnoR84Vne/edit?usp=sharing&ouid=106410104463954015235&rtpof=true&sd=true"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Resume Gdrive (opens in new tab)"
+        >
+          <img src="images/myresume.gif" alt="" width="80" height="80" decoding="async" />
+        </a>
+
+        <a
+          class="planet-link planet-why"
+          href="someday.html"
+          aria-label="Why this site looks this way"
+        >
+          <img src="images/why.gif" alt="" width="80" height="80" decoding="async" />
+        </a>
+
+        <a
+          class="planet-link planet-email"
+          href="mailto:aditya.net09@gmail.com"
+          aria-label="Email Aditya"
+        >
+          <img src="images/Eatmail.gif" alt="" width="80" height="80" decoding="async" />
+        </a>
+
+        <a
+          class="planet-link planet-about"
+          href="about.html"
+          aria-label="About me"
+        >
+          <img src="images/aboutme1.gif" alt="" width="80" height="80" decoding="async" />
+        </a>
+
+        <a
+          class="planet-link planet-github"
+          href="https://www.github.com/hello-adi/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub (opens in new tab)"
+        >
+          <img src="images/a_pc.gif" alt="" width="80" height="80" decoding="async" />
+        </a>
+
+        <a
+          class="planet-link planet-sitemap"
+          href="sitemap.html"
+          aria-label="Site map"
+        >
+          <img src="images/p-sitemap.gif" alt="" width="80" height="80" decoding="async" />
+        </a>
+      </nav>
     </main>
 
-    <!-- Footer Section -->
-    <footer>
-      <br />
-      <!-- <small>☮∀∃</small> -->
-    </footer>
+    <footer></footer>
+
+    <script src="js/hero.js" defer></script>
+    <script src="js/audio.js" defer></script>
   </body>
 </html>

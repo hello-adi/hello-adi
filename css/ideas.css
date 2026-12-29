@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  min-height: 100dvh;
+  min-height: 100vh;
+  background: #000;
+  cursor: url("../images/cursor/Abstract 1.ico"), auto;
+  color: aliceblue;
+  font-family: system-ui, sans-serif;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: var(--safe-bottom);
+}
+
+.ideas-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+#hero {
+  max-width: min(200px, 50vw);
+  height: auto;
+}

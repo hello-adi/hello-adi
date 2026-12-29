@@ -1,24 +1,69 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
   <head>
-    <title>Bouncing DVD Logo</title>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="description" content="Bouncing DVD logo — random fun page." />
+    <title>Random — Bouncing DVD Logo</title>
+    <link rel="icon" type="image/x-icon" href="images/cursor/sun.ico" />
+    <link rel="stylesheet" href="css/tokens.css" />
     <style>
-      * {
+      body {
         margin: 0;
-        padding: 0;
-        color: red;
-        font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
-          "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
-        background-color: black;
+        background: #000;
+        color: #9ae29a;
+        font-family: system-ui, "Lucida Sans", sans-serif;
+        overflow: hidden;
+        min-height: 100dvh;
+        min-height: 100vh;
       }
-      h1 {
-        text-align: center;
-        color: 9ae29a;
+
+      .random-chrome {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 10;
+        padding: calc(0.35rem + env(safe-area-inset-top, 0px)) 0.5rem 0.35rem
+          calc(0.5rem + env(safe-area-inset-left, 0px));
+      }
+
+      .random-chrome .home-control {
+        margin: 0;
+        color: #9ae29a;
+      }
+
+      #tv-screen {
+        display: block;
+        width: 100%;
+        height: 100dvh;
+        height: 100vh;
+        max-width: none;
       }
     </style>
   </head>
-
   <body>
-    <canvas id="tv-screen"></canvas>
+    <a class="skip-link" href="#tv-screen">Skip to animation</a>
+    <h1 class="sr-only">Bouncing DVD Logo</h1>
+
+    <div class="random-chrome">
+      <a class="home-control" href="index.html" aria-label="Home">
+        <img src="images/back2.gif" alt="" width="36" height="36" />
+      </a>
+    </div>
+
+    <canvas
+      id="tv-screen"
+      role="img"
+      aria-label="Animated bouncing DVD logo on a black screen. Decorative."
+    ></canvas>
+    <p class="sr-only">
+      A classic DVD-screensaver style animation. There is no interactive
+      content beyond the home link.
+    </p>
+
     <script src="random.js"></script>
   </body>
 </html>
